@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html b:css='false'
+      b:defaultwidgetversion='2'
+      b:layoutsVersion='3'
+      b:responsive='true'
+      expr:dir='data:blog.languageDirection'
+      xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+<head>
+  <meta charset='UTF-8'/>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover'/>
+  <meta name='theme-color' content='#10172f'/>
+  <meta name='robots' content='index, follow'/>
+  <meta name='description' content='Portal Sistem Informasi SMP Negeri 4 Jember.'/>
+
+  <title><data:blog.pageTitle/></title>
+
+  <b:include data='blog' name='all-head-content'/>
+
+  <b:skin><![CDATA[
+
+    /* =====================================
+       BLOGGER FULL SCREEN APPLICATION
+       SMP NEGERI 4 JEMBER
+    ====================================== */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      width: 100%;
+      height: 100%;
+      min-height: 100%;
+      overflow: hidden;
+      background: #10172f;
+    }
+
+    body {
+      width: 100%;
+      height: 100%;
+      min-height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #10172f;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    #app-container {
+      position: fixed;
+      z-index: 999999;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      height: 100vh;
+      height: 100dvh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #10172f;
+    }
+
+    #school-app {
+      display: block;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      min-width: 100%;
+      min-height: 100%;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      outline: none;
+      background: #ffffff;
+    }
+
+    /* HIDE BLOGGER DEFAULT ELEMENTS */
+
+    #navbar-iframe,
+    .navbar,
+    .blog-pager,
+    .post-footer,
+    .post-header,
+    .footer,
+    .header,
+    .sidebar,
+    .sidebar-container,
+    .header-outer,
+    .footer-outer,
+    .post-title,
+    .post-outer,
+    .date-header,
+    .blog-feeds {
+      display: none !important;
+    }
+
+    #main,
+    .main,
+    .main-outer,
+    .content-outer,
+    .content-inner {
+      display: none !important;
+      visibility: hidden !important;
+    }
+
+    /* MOBILE */
+
+    @media screen and (max-width: 768px) {
+      html,
+      body,
+      #app-container {
+        width: 100%;
+        height: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+      }
+
+      #school-app {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+    }
+
+    /* TABLET AND DESKTOP */
+
+    @media screen and (min-width: 769px) {
+      #app-container {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+      }
+    }
+
+  ]]></b:skin>
+
+</head>
+
+<body>
+
+  <!-- MAIN APPLICATION -->
+
+  <div id='app-container'>
+
+    <iframe
+      id='school-app'
+      src='https://script.google.com/macros/s/AKfycbxh9oRrmZ-p7MhyAlp4ftgNWMe0_nWYkDOc4l8rWWhquoC2FxqOJIQ4x9h6Kd_A8uvkEA/exec'
+      title='SMP NEGERI 4 JEMBER - SISTEM INFORMASI SEKOLAH'
+      allow='geolocation; camera; microphone; fullscreen'
+      allowfullscreen='allowfullscreen'
+      loading='eager'
+      referrerpolicy='strict-origin-when-cross-origin'>
+      Browser Anda tidak mendukung iframe.
+    </iframe>
+
+  </div>
+
+  <!-- REQUIRED BLOGGER SECTION -->
+
+  <b:section
+    id='main'
+    class='main'
+    maxwidgets='1'
+    showaddelement='no'>
+  </b:section>
+
+</body>
+</html>
